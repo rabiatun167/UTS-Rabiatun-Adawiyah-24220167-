@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTS Rabiatun Adawiyah</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Royal Dashboard</h1>
+        <input type="text" placeholder="Cari Kelas, Dokumen, Aktivitas dll...">
+    </header>
+    <main>
+        <div class="nav">
+            <div onclick="reset()"><a>Home</a></div>
+            <div onclick="gantiNama()"><a>Mahasiswa</a></div>
+            <div onclick="gantiKelas()"><a>Kelas</a></div>
+            <div  onclick="Aktivitas()"><a>Aktivitas</a></div>
+            <div onclick="Statistik()"><a>Statistik</a></div>
+            <div onclick="Lampiran()"><a>Dokumen</a></div>
+            <div class="setting"><a >Settings</a></div>
+            <div class="signout"><a >Sign Out</a></div>
+        </div>
+
+        <div class="main">
+            <div>
+            <h1 id="nama">Selamat Datang!</h1>
+            <h1 id="kelas"></h1>
+            <p>Kamu memiliki Statistik, 3 Progres Kelas, 4  Aktifitas Selanjutnya dan 3 Lampiran
+            Dokumen yang ada pada aplikasi ini.</p>
+            </div>
+            <div class="foto">
+            <img src="foto awa.jpg">
+            </div> 
+        </div>
+
+        <div class="aside">
+            <h3>Statistik Mahasiswa</h3>
+            <img src="Chart.svg">
+        </div>
+
+        <div class="section1">
+            <h3>Progres Kelas</h3>
+            <div class="onclick">
+                <h5>Mata Kuliah A</h5>
+                <p>78 Pendaftar</p>
+            </div>
+            <div class="onclick">
+                <h5>Mata Kuliah B</h5>
+                <p>30 Pedaftar</p>
+            </div>
+            <div class="onclick">
+                <h5>Mata Kuliah C</h5>
+                <p>48 Pendaftar</p>
+            </div>
+            <div class="onclick">
+                <h5>Mata Kuliah D</h5>
+                <p>10 Pedaftar</p>
+            </div>
+        </div>
+
+        <div class="section2">
+            <h3>Aktivitas Selanjutnya</h3>
+            <div class="onclick">
+                <h5>Perkuliahan Daring 1</h5>
+                <p>Senin, 15 Januari 2025</p>
+            </div>
+                <div class="onclick">
+                <h5>Perkuliahan Daring 2</h5>
+                <p>Selasa, 15 Februari 2025</p>
+            </div>
+            <div class="onclick">
+                <h5>Perkuliahan Daring 3</h5>
+                <p>Rabu, 15 Maret 2025</p>
+            </div>
+            <div class="onclick">
+                <h5>Perkuliahan Daring 4</h5>
+                <p>Kamis, 15 April 2025</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            <h3>Lampiran</h3>
+            <div class="onclick">
+                <p class="f">Lampiran Dokumen 1 -</p>
+                <p>Matakuliah A | Tugas Bersama Perkuliahan Daring |</p>
+                <a href="">Lihat Dokumen</a>
+            </div>
+            <div class="onclick">  
+                <p class="f">Lampiran Dokumen 2 -</p>
+                <p>Matakuliah B | Tugas Bersama Perkuliahan Daring |</p>
+                <a href="">Lihat Dokumen</a>
+            </div>
+            <div class="onclick">
+                <p class="f">Lampiran Dokumen 3 -</p>
+                <p>Matakuliah C | Tugas Bersama Perkuliahan Daring |</p>
+                <a href="">Lihat Dokumen</a>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,223 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: arial;
+}
+
+body {
+    background-color: rgb(219, 234, 250);
+    padding: 15px;
+}
+
+header {
+    display: flex;
+    color: rgb(6, 46, 62);
+}
+
+header h1 {
+    font-size: 25px;
+    font-weight: bold;
+    padding-left: 10px;
+}
+
+header input {
+    margin-left: 700px;
+    padding: 10px;
+    border: solid 1px blue;
+    border-radius: 8px;
+    width: 260px;
+    height: 7px;
+    margin-top: 8px;
+}
+
+.nav {
+    background-color: rgb(55, 0, 255);
+    border-radius: 8px;
+    color: aliceblue;
+}
+
+.nav div {
+    padding: 22px;
+    color: aliceblue;
+    text-align: left;    
+
+}
+
+.nav div a {
+    text-align: center;
+    font-weight: bold;
+    padding: 60px;
+
+}
+
+.nav div:hover {
+    background-color:  #06063f;
+    color: white;
+    cursor: pointer;
+}
+
+.setting a {
+    color: rgb(118, 228, 248);
+}
+
+.signout a {
+    color: darkorange;
+}
+
+.main {
+    display: flex;
+    background-color: rgb(55, 0, 255);
+    border-radius: 5px;
+    padding: 10px;
+    color: aliceblue;
+    margin-bottom: 5px;
+    height: 150px;
+}
+
+.main h1, 
+.main p {
+    padding: 5px;
+}
+
+.main p {
+    margin-top: 10px;
+}
+
+.foto {
+    width: 430px;
+}
+
+.foto img {
+    border-radius: 100px;
+    width: 100px;
+    height: 100px;
+    border: 2px solid aliceblue;
+    margin-left: 120px;
+    margin-top: 15px;   
+}
+
+.aside {
+    padding: 10px;
+    background-color: aliceblue;
+    border-radius: 8px;
+    object-fit: contain;
+
+} 
+
+.aside h3{
+    margin-top: 10px;
+}
+
+.aside img {
+    width: 380px;
+    margin-top: 10px;
+    padding-top: 10px;
+    padding-left: 20px;
+}
+
+.section1,
+.section2 {
+    border-radius: 8px;
+    background-color: aliceblue;
+    padding: 8px;
+    height: 330px;
+}
+
+
+.section1 div,
+.section2 div{
+    background-color: rgb(222, 223, 225);
+    margin: 13px 3px 13px 3px;
+    border-radius: 8px;
+    padding: 10px;
+    transition: all 0.3s;
+}
+
+.section1 h3,
+.section2 h3 {
+    margin: 8px;
+}
+
+.section1 div p,
+.section2 div p {
+    color: darkblue;
+    margin-top: 6px;
+}
+
+
+.footer {
+    background-color: aliceblue;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.footer div {
+    display: flex;
+    background-color: rgb(222, 223, 225);
+    border-radius: 8px;
+    margin: 10px;
+    padding: 25px;
+}
+
+.f {
+    color: black;
+    font-weight: bold;
+}
+
+.footer div p {
+    color: black;
+    margin-left: 5px;
+}
+
+.footer div a {
+    font-weight: bold;
+    color: darkblue;
+    margin-left: 10px;
+}
+
+.onclick {
+  transition: 0.3s;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.onclick:hover {
+  background-color: #5131e3;
+  transform: scale(1.02);    
+}
+
+.section1 div:hover,
+.section2 div:hover,
+.footer div:hover {
+    background: #46a1fd;
+}
+
+.aside.focus, 
+.footer.focus{
+    background: darkorange;
+}
+
+.section1.focus, 
+.section2.focus {
+    background: darkorange;
+}
+
+main {
+    margin-top: 10px;
+    display: grid;
+    gap: 15px;
+    padding: 15px;
+    grid-template-columns: 1.7fr 1.9fr 1.2fr 1.8fr;
+    grid-template-rows: auto 1.5fr auto;
+    grid-template-areas: 
+    'nav main main main' 
+    'nav aside section1 section2'
+    'nav footer footer footer';
+}
+
+.nav {grid-area: nav;}
+.main {grid-area: main;}
+.aside {grid-area: aside;}
+.section1 {grid-area: section1;}
+.section2 {grid-area: section2;}
+.footer {grid-area: footer;}
